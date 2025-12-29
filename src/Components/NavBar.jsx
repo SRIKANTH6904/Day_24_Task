@@ -12,6 +12,7 @@ const NavBar = () => {
     <div className="flex gap-5 text-white ">  
          <Link to="">UseEffect</Link>        
          <Link to="timer">Timer</Link>        
+         <Link to="formhandling">Formhandling</Link>        
     
     </div>
 
